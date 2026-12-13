@@ -19,7 +19,7 @@ function data(){
     text = zi+ "/" + luna+ "/"+ an;
 
     div = document.getElementById("data");
-    div.innerHTML = "Procopii Tatiana" + " " + text; 
+    div.innerHTML = "© 2026 by Procopii Tatiana is licensed under CC BY-NC-SA 4.0 " + " " + " </br>" + text; 
 }
 data();
 

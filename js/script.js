@@ -7,7 +7,11 @@ var date = {
 };
 
 function send() {
-
+var date = {
+    name: document.getElementById("name").value,
+    email: document.getElementById("email").value,
+    message: document.getElementById("message").value
+};
     if (document.getElementById("formular").checkValidity() == false) {
         document.getElementById("formular").reportValidity();
         return;
@@ -21,3 +25,4 @@ function send() {
             console.log(error);
         })
 }
+
